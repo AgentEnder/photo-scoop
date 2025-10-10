@@ -1,0 +1,21 @@
+{
+    "name": "docs-site",
+    "$schema": "../../node_modules/nx/schemas/project-schema.json",
+    "sourceRoot": "packages/docs-site",
+    "projectType": "application",
+    "targets": {
+        "deploy": {
+            "executor": "nx-github-pages:deploy",
+            "options": {
+                "directory": "packages/docs-site",
+                "remote": "https://github.com/agentender/photo-scoop"
+            }
+        },
+        "serve": {
+            "command": "npx http-server -c-1 -p 3000",
+            "options": {
+                "cwd": "{projectRoot}"
+            }
+        }
+    }
+}

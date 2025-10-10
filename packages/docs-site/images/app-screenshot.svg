@@ -1,0 +1,50 @@
+<!-- Placeholder for App Screenshot -->
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+    <rect width="800" height="600" fill="#f0f2f5" />
+    <rect x="50" y="50" width="700" height="500" rx="10" fill="white" stroke="#dddfe2"
+        stroke-width="2" />
+
+    <!-- Header bar -->
+    <rect x="50" y="50" width="700" height="60" rx="10" fill="#1877f2" />
+    <text x="400" y="88" font-family="Arial, sans-serif" font-size="24" fill="white"
+        text-anchor="middle" font-weight="bold">PhotoScoop</text>
+
+    <!-- Content area -->
+    <rect x="70" y="130" width="200" height="30" rx="5" fill="#e7f3ff" />
+    <text x="80" y="150" font-family="Arial, sans-serif" font-size="14" fill="#1877f2">Directory:
+        C:\Photos\Facebook</text>
+
+    <rect x="70" y="180" width="660" height="200" rx="5" fill="#f0f2f5" stroke="#dddfe2"
+        stroke-width="1" />
+    <text x="400" y="210" font-family="Arial, sans-serif" font-size="16" fill="#65676b"
+        text-anchor="middle">Export Progress</text>
+
+    <!-- Progress bar -->
+    <rect x="90" y="240" width="620" height="30" rx="15" fill="white" stroke="#dddfe2"
+        stroke-width="1" />
+    <rect x="90" y="240" width="400" height="30" rx="15" fill="#28a745" />
+    <text x="400" y="260" font-family="Arial, sans-serif" font-size="14" fill="white"
+        text-anchor="middle" font-weight="bold">65% Complete</text>
+
+    <!-- Stats -->
+    <text x="90" y="300" font-family="Arial, sans-serif" font-size="14" fill="#65676b">Posts: 324 /
+        500</text>
+    <text x="90" y="330" font-family="Arial, sans-serif" font-size="14" fill="#65676b">Images: 1,247
+        / 1,890</text>
+    <text x="90" y="360" font-family="Arial, sans-serif" font-size="14" fill="#65676b">Time
+        Remaining: 12 minutes</text>
+
+    <!-- Buttons -->
+    <rect x="70" y="410" width="120" height="40" rx="8" fill="#ffc107" />
+    <text x="130" y="436" font-family="Arial, sans-serif" font-size="14" fill="#333"
+        text-anchor="middle" font-weight="bold">Pause</text>
+
+    <rect x="210" y="410" width="120" height="40" rx="8" fill="#6c757d" />
+    <text x="270" y="436" font-family="Arial, sans-serif" font-size="14" fill="white"
+        text-anchor="middle" font-weight="bold">Open Folder</text>
+
+    <!-- Decorative elements -->
+    <circle cx="680" cy="170" r="8" fill="#28a745" />
+    <text x="660" y="175" font-family="Arial, sans-serif" font-size="12" fill="#28a745"
+        text-anchor="end">Online</text>
+</svg>

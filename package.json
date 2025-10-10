@@ -1,30 +1,34 @@
 {
-  "name": "immich-export",
-  "private": true,
-  "version": "0.1.0",
-  "type": "module",
-  "scripts": {
-    "dev": "vite",
-    "build": "nx exec -- npm run _build",
-    "preview": "vite preview",
-    "tauri": "tauri",
-    "_build": "tsc && vite build"
-  },
-  "dependencies": {
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1",
-    "@tauri-apps/api": "^2",
-    "@tauri-apps/plugin-opener": "^2"
-  },
-  "devDependencies": {
-    "@types/react": "^18.3.1",
-    "@types/react-dom": "^18.3.1",
-    "@vitejs/plugin-react": "^4.3.4",
-    "typescript": "~5.6.2",
-    "vite": "^6.0.3",
-    "@tauri-apps/cli": "^2",
-    "nx": "21.6.4"
-  },
-  "packageManager": "pnpm@8.15.1+sha1.8adba2d20330c02d3856e18c4eb3819d1d3ca6aa",
-  "nx": {}
+    "name": "@photo-scoop/source",
+    "private": true,
+    "version": "0.1.0",
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "nx exec -- npm run _build",
+        "preview": "vite preview",
+        "tauri": "tauri",
+        "_build": "tsc && vite build"
+    },
+    "dependencies": {
+        "@nx/workspace": "^21.6.4",
+        "nx-github-pages": "^1.2.0"
+    },
+    "devDependencies": {
+        "@nx/vite": "21.6.4",
+        "@nx/web": "21.6.4",
+        "@tauri-apps/cli": "^2",
+        "@types/react": "^18.3.1",
+        "@types/react-dom": "^18.3.1",
+        "@vitejs/plugin-react": "^4.3.4",
+        "@vitest/ui": "^3.0.0",
+        "http-server": "^14.1.1",
+        "jiti": "2.4.2",
+        "nx": "21.6.4",
+        "typescript": "~5.6.2",
+        "vite": "^6.0.3",
+        "vitest": "^3.0.0"
+    },
+    "packageManager": "pnpm@8.15.1+sha1.8adba2d20330c02d3856e18c4eb3819d1d3ca6aa",
+    "nx": {}
 }

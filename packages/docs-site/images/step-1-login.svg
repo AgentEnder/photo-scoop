@@ -1,0 +1,26 @@
+<!-- Placeholder for Step 1 - Login -->
+<svg width="600" height="400" xmlns="http://www.w3.org/2000/svg">
+    <rect width="600" height="400" fill="#f0f2f5" />
+    <rect x="100" y="50" width="400" height="300" rx="10" fill="white" stroke="#dddfe2"
+        stroke-width="2" />
+
+    <!-- Facebook logo -->
+    <circle cx="300" cy="120" r="30" fill="#1877f2" />
+    <text x="300" y="132" font-family="Arial, sans-serif" font-size="36" fill="white"
+        text-anchor="middle" font-weight="bold">f</text>
+
+    <!-- Title -->
+    <text x="300" y="180" font-family="Arial, sans-serif" font-size="20" fill="#1c1e21"
+        text-anchor="middle" font-weight="bold">Login with Facebook</text>
+    <text x="300" y="210" font-family="Arial, sans-serif" font-size="14" fill="#65676b"
+        text-anchor="middle">Authenticate to access your photos</text>
+
+    <!-- Login button -->
+    <rect x="150" y="240" width="300" height="50" rx="8" fill="#1877f2" />
+    <text x="300" y="270" font-family="Arial, sans-serif" font-size="16" fill="white"
+        text-anchor="middle" font-weight="bold">Continue with Facebook</text>
+
+    <!-- Privacy note -->
+    <text x="300" y="320" font-family="Arial, sans-serif" font-size="12" fill="#65676b"
+        text-anchor="middle">🔒 Your data stays on your device</text>
+</svg>

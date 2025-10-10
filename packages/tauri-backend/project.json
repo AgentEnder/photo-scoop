@@ -1,0 +1,15 @@
+{
+    "name": "tauri-backend",
+    "targets": {
+        "build": {
+            "command": "tauri build",
+            "dependsOn": ["^build"]
+        },
+        "dev": {
+            "command": "tauri dev",
+            "dependsOn": ["^dev"],
+            "continuous": true
+        }
+    },
+    "implicitDependencies": ["photo-scoop"]
+}

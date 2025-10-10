@@ -4,22 +4,22 @@ A desktop application built with Tauri and React that demonstrates Facebook OAut
 
 ## Features
 
-- ✅ Facebook OAuth 2.0 authentication for desktop apps
-- ✅ Manual login flow implementation (no SDK required)
-- ✅ Secure token handling with CSRF protection
-- ✅ User profile display with name, email, and profile picture
-- ✅ Access token management with expiration tracking
-- ✅ Persistent authentication state (survives app restarts)
-- ✅ Clean, modern UI with dark mode support
+-   ✅ Facebook OAuth 2.0 authentication for desktop apps
+-   ✅ Manual login flow implementation (no SDK required)
+-   ✅ Secure token handling with CSRF protection
+-   ✅ User profile display with name, email, and profile picture
+-   ✅ Access token management with expiration tracking
+-   ✅ Persistent authentication state (survives app restarts)
+-   ✅ Clean, modern UI with dark mode support
 
 ## Prerequisites
 
 Before you begin, ensure you have the following installed:
 
-- **Node.js** (v16 or later) - [Download](https://nodejs.org/)
-- **pnpm** package manager - Install via: `npm install -g pnpm`
-- **Rust** (for Tauri) - [Install via rustup](https://rustup.rs/)
-- **Facebook Developer Account** - [Sign up](https://developers.facebook.com/)
+-   **Node.js** (v16 or later) - [Download](https://nodejs.org/)
+-   **pnpm** package manager - Install via: `npm install -g pnpm`
+-   **Rust** (for Tauri) - [Install via rustup](https://rustup.rs/)
+-   **Facebook Developer Account** - [Sign up](https://developers.facebook.com/)
 
 ## Facebook App Setup
 
@@ -29,8 +29,8 @@ Before you begin, ensure you have the following installed:
 2. Click "My Apps" → "Create App"
 3. Choose "Consumer" as the app type
 4. Fill in your app details:
-   - App Name: Choose a name for your app
-   - App Contact Email: Your email address
+    - App Name: Choose a name for your app
+    - App Contact Email: Your email address
 5. Click "Create App"
 
 ### Step 2: Add Facebook Login Product
@@ -43,9 +43,9 @@ Before you begin, ensure you have the following installed:
 
 1. Go to "Facebook Login" → "Settings" in the left sidebar
 2. Under "Client OAuth Settings", add the following:
-   - **Valid OAuth Redirect URIs**: `https://www.facebook.com/connect/login_success.html`
-   - Enable "Client OAuth Login"
-   - Enable "Web OAuth Login"
+    - **Valid OAuth Redirect URIs**: `https://www.facebook.com/connect/login_success.html`
+    - Enable "Client OAuth Login"
+    - Enable "Web OAuth Login"
 3. Click "Save Changes"
 
 ### Step 4: Get Your Credentials
@@ -68,7 +68,6 @@ Create a `.env` file in the root directory and add your Facebook credentials:
 
 ```env
 VITE_FACEBOOK_APP_ID=your_facebook_app_id_here
-VITE_FACEBOOK_APP_SECRET=your_facebook_app_secret_here
 VITE_REDIRECT_URI=https://www.facebook.com/connect/login_success.html
 ```
 
@@ -81,9 +80,10 @@ pnpm tauri dev
 ```
 
 This will:
-- Start the Vite development server
-- Compile the Rust backend
-- Launch the desktop application
+
+-   Start the Vite development server
+-   Compile the Rust backend
+-   Launch the desktop application
 
 ## Usage
 
@@ -98,21 +98,23 @@ This will:
 ### After Login
 
 Once authenticated, you can:
-- View your Facebook profile information (name, email, profile picture)
-- See when your access token expires
-- View your access token (click "View Access Token")
-- Logout to clear your session
+
+-   View your Facebook profile information (name, email, profile picture)
+-   See when your access token expires
+-   View your access token (click "View Access Token")
+-   Logout to clear your session
 
 ### Authentication Persistence
 
 Your authentication state is automatically saved to localStorage and persists across app restarts until:
-- You manually log out
-- Your access token expires
+
+-   You manually log out
+-   Your access token expires
 
 ## Project Structure
 
 ```
-immich-export/
+photo-scoop/
 ├── src/
 │   ├── lib/
 │   │   └── facebookAuth.ts      # Facebook OAuth implementation
@@ -144,16 +146,16 @@ This app implements Facebook's [Manual Login Flow](https://developers.facebook.c
 
 ### Security Features
 
-- **CSRF Protection**: Uses state parameter to prevent cross-site request forgery
-- **Token Validation**: Verifies tokens on the server side before use
-- **Secure Storage**: App secret is never exposed to the frontend
-- **Token Expiration**: Automatically checks and handles expired tokens
+-   **CSRF Protection**: Uses state parameter to prevent cross-site request forgery
+-   **Token Validation**: Verifies tokens on the server side before use
+-   **Secure Storage**: App secret is never exposed to the frontend
+-   **Token Expiration**: Automatically checks and handles expired tokens
 
 ## Available Scripts
 
-- `pnpm tauri dev` - Run the app in development mode
-- `pnpm tauri build` - Build the app for production
-- `pnpm run dev` - Start only the frontend dev server (without Tauri)
+-   `pnpm tauri dev` - Run the app in development mode
+-   `pnpm tauri build` - Build the app for production
+-   `pnpm run dev` - Start only the frontend dev server (without Tauri)
 
 ## Building for Production
 
@@ -174,26 +176,29 @@ This will create platform-specific installers in `src-tauri/target/release/bundl
 ### "OAuth timeout" or "OAuth cancelled"
 
 **Possible causes**:
-- User closed the login window without completing authentication
-- Network connectivity issues
-- Invalid Facebook App configuration
+
+-   User closed the login window without completing authentication
+-   Network connectivity issues
+-   Invalid Facebook App configuration
 
 **Solution**: Verify your Facebook App settings and try again.
 
 ### "Access token is not valid"
 
 **Possible causes**:
-- Token has expired
-- Invalid App ID or App Secret
-- Token was generated for a different app
+
+-   Token has expired
+-   Invalid App ID or App Secret
+-   Token was generated for a different app
 
 **Solution**: Try logging out and logging in again. Verify your Facebook App credentials.
 
 ### "Failed to create window"
 
 **Possible causes**:
-- Tauri webview dependencies not installed
-- Platform-specific issues
+
+-   Tauri webview dependencies not installed
+-   Platform-specific issues
 
 **Solution**: Ensure all Tauri prerequisites are installed. See [Tauri Prerequisites](https://tauri.app/start/prerequisites/).
 
@@ -201,31 +206,32 @@ This will create platform-specific installers in `src-tauri/target/release/bundl
 
 ### Facebook Graph API Endpoints Used
 
-- **OAuth Dialog**: `https://www.facebook.com/v24.0/dialog/oauth`
-- **Token Debug**: `https://graph.facebook.com/v24.0/debug_token`
-- **User Profile**: `https://graph.facebook.com/v24.0/me`
-- **Permissions**: `https://graph.facebook.com/v24.0/me/permissions`
+-   **OAuth Dialog**: `https://www.facebook.com/v24.0/dialog/oauth`
+-   **Token Debug**: `https://graph.facebook.com/v24.0/debug_token`
+-   **User Profile**: `https://graph.facebook.com/v24.0/me`
+-   **Permissions**: `https://graph.facebook.com/v24.0/me/permissions`
 
 ### Requested Permissions
 
-- `public_profile` - Basic profile information (name, profile picture)
-- `email` - User's email address
+-   `public_profile` - Basic profile information (name, profile picture)
+-   `email` - User's email address
 
 ## Resources
 
-- [Facebook Login Manual Flow Documentation](https://developers.facebook.com/docs/facebook-login/guides/advanced/manual-flow/)
-- [Tauri Documentation](https://tauri.app/)
-- [Facebook Graph API Reference](https://developers.facebook.com/docs/graph-api/)
-- [React Documentation](https://react.dev/)
+-   [Facebook Login Manual Flow Documentation](https://developers.facebook.com/docs/facebook-login/guides/advanced/manual-flow/)
+-   [Tauri Documentation](https://tauri.app/)
+-   [Facebook Graph API Reference](https://developers.facebook.com/docs/graph-api/)
+-   [React Documentation](https://react.dev/)
 
 ## Security Note
 
 **Never commit your `.env` file** to version control. The `.gitignore` file is configured to exclude it, but always verify before pushing code.
 
 Keep your App Secret secure:
-- Never expose it in client-side code
-- Don't share it in screenshots or logs
-- Regenerate it immediately if compromised
+
+-   Never expose it in client-side code
+-   Don't share it in screenshots or logs
+-   Regenerate it immediately if compromised
 
 ## License
 
