@@ -2,7 +2,8 @@
  * MenuBar Component
  * Desktop-style menu bar with auth status and application actions
  */
-
+import { window as t } from "@tauri-apps/api";
+import { confirm } from "@tauri-apps/plugin-dialog";
 import type { AuthState } from "../types/facebook";
 import "./MenuBar.css";
 
@@ -13,10 +14,10 @@ interface MenuBarProps {
 }
 
 export function MenuBar({ authState, onLogout, onSettings }: MenuBarProps) {
-    const handleQuit = () => {
-        if (window.confirm("Are you sure you want to quit?")) {
+    const handleQuit = async () => {
+        if (await confirm("Are you sure you want to quit?")) {
             // Tauri quit command
-            window.close();
+            t.getCurrentWindow().close();
         }
     };
 
