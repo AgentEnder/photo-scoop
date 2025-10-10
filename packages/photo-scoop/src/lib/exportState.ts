@@ -34,8 +34,13 @@ export function createInitialExportState(config: ExportConfig): ExportState {
         progress: {
             totalPosts: 0,
             processedPosts: 0,
+            totalPhotos: 0,
+            processedPhotos: 0,
+            totalVideos: 0,
+            processedVideos: 0,
             totalImages: 0,
             downloadedImages: 0,
+            downloadedVideos: 0,
             errors: [],
         },
         rateLimit: {
@@ -44,9 +49,18 @@ export function createInitialExportState(config: ExportConfig): ExportState {
             isLimited: false,
         },
         processedPostIds: [],
+        processedPhotoIds: [],
+        processedVideoIds: [],
         downloadedImageUrls: [],
+        downloadedVideoUrls: [],
+        downloadItems: [],
         isPaused: false,
         isComplete: false,
+        completedSources: {
+            feed: false,
+            photos: false,
+            videos: false,
+        },
     };
 }
 

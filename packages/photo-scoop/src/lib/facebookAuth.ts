@@ -379,6 +379,139 @@ export class FacebookAuth {
         // Remove duplicates
         return [...new Set(imageUrls)];
     }
+
+    /**
+     * Fetch photos from /me/photos endpoint
+     * Includes photos the user is tagged in
+     */
+    async getPhotos(
+        accessToken: string,
+        limit: number = 25,
+        nextPageUrl?: string
+    ): Promise<import("../types/facebook").FacebookPhotosResponse> {
+        const url =
+            nextPageUrl ||
+            `${FACEBOOK_GRAPH_API}/me/photos?fields=id,created_time,from,name,picture,link,images,place,album,backdated_time,backdated_time_granularity&limit=${limit}`;
+
+        const response = await fetch(url, {
+            headers: {
+                Authorization: `Bearer ${accessToken}`,
+            },
+        });
+
+        if (!response.ok) {
+            throw new Error(`Failed to fetch photos: ${response.statusText}`);
+        }
+
+        return response.json();
+    }
+
+    /**
+     * Fetch all photos from /me/photos with pagination
+     */
+    async *getAllPhotos(
+        accessToken: string,
+        limit: number = 25,
+        maxPhotos?: number
+    ): AsyncGenerator<
+        import("../types/facebook").FacebookPhoto[],
+        void,
+        unknown
+    > {
+        let nextPageUrl: string | undefined = undefined;
+        let totalFetched = 0;
+
+        while (true) {
+            const response = await this.getPhotos(
+                accessToken,
+                limit,
+                nextPageUrl
+            );
+
+            if (!response.data || response.data.length === 0) {
+                break;
+            }
+
+            yield response.data;
+            totalFetched += response.data.length;
+
+            if (maxPhotos && totalFetched >= maxPhotos) {
+                break;
+            }
+
+            if (response.paging?.next) {
+                nextPageUrl = response.paging.next;
+            } else {
+                break;
+            }
+        }
+    }
+
+    /**
+     * Fetch videos from /me/videos endpoint
+     */
+    async getVideos(
+        accessToken: string,
+        limit: number = 25,
+        nextPageUrl?: string
+    ): Promise<import("../types/facebook").FacebookVideosResponse> {
+        const url =
+            nextPageUrl ||
+            `${FACEBOOK_GRAPH_API}/me/videos/uploaded?fields=id,created_time,from,title,description,picture,source,permalink_url,place,length,backdated_time,backdated_time_granularity&limit=${limit}`;
+
+        const response = await fetch(url, {
+            headers: {
+                Authorization: `Bearer ${accessToken}`,
+            },
+        });
+
+        if (!response.ok) {
+            throw new Error(`Failed to fetch videos: ${response.statusText}`);
+        }
+
+        return response.json();
+    }
+
+    /**
+     * Fetch all videos from /me/videos with pagination
+     */
+    async *getAllVideos(
+        accessToken: string,
+        limit: number = 25,
+        maxVideos?: number
+    ): AsyncGenerator<
+        import("../types/facebook").FacebookVideo[],
+        void,
+        unknown
+    > {
+        let nextPageUrl: string | undefined = undefined;
+        let totalFetched = 0;
+
+        while (true) {
+            const response = await this.getVideos(
+                accessToken,
+                limit,
+                nextPageUrl
+            );
+
+            if (!response.data || response.data.length === 0) {
+                break;
+            }
+
+            yield response.data;
+            totalFetched += response.data.length;
+
+            if (maxVideos && totalFetched >= maxVideos) {
+                break;
+            }
+
+            if (response.paging?.next) {
+                nextPageUrl = response.paging.next;
+            } else {
+                break;
+            }
+        }
+    }
 }
 
 /**

@@ -15,6 +15,9 @@ importers:
         specifier: ^1.2.0
         version: 1.2.0(nx@21.6.4)
     devDependencies:
+      '@nx/devkit':
+        specifier: ^21.6.4
+        version: 21.6.4(nx@21.6.4)
       '@nx/vite':
         specifier: 21.6.4
         version: 21.6.4(nx@21.6.4)(typescript@5.6.3)(vite@6.3.6)(vitest@3.2.4)
@@ -54,6 +57,12 @@ importers:
       vitest:
         specifier: ^3.0.0
         version: 3.2.4(@vitest/ui@3.2.4)(jiti@2.4.2)
+
+  packages/docs-site:
+    devDependencies:
+      '@types/node':
+        specifier: ^24.7.1
+        version: 24.7.1
 
   packages/photo-scoop:
     dependencies:
@@ -2181,6 +2190,12 @@ packages:
     resolution: {integrity: sha512-dWHzHa2WqEXI/O1E9OjrocMTKJl2mSrEolh1Iomrv6U+JuNwaHXsXx9bLu5gG7BUWFIN0skIQJQ/L1rIex4X6w==}
     dev: true
 
+  /@types/node@24.7.1:
+    resolution: {integrity: sha512-CmyhGZanP88uuC5GpWU9q+fI61j2SkhO3UGMUdfYRE6Bcy0ccyzn1Rqj9YAB/ZY4kOXmNf0ocah5GtphmLMP6Q==}
+    dependencies:
+      undici-types: 7.14.0
+    dev: true
+
   /@types/parse-json@4.0.2:
     resolution: {integrity: sha512-dISoDXWWQwUquiKsyZ4Ng+HX2KsPL7LyHKHQwgGFEA3IaKac4Obd+h2a/a6waisAoepJlBcx9paWqjA8/HVjCw==}
     dev: true
@@ -3828,6 +3843,10 @@ packages:
     resolution: {integrity: sha512-hjcS1mhfuyi4WW8IWtjP7brDrG2cuDZukyrYrSauoXGNgx0S7zceP07adYkJycEr56BOUTNPzbInooiN3fn1qw==}
     engines: {node: '>=14.17'}
     hasBin: true
+    dev: true
+
+  /undici-types@7.14.0:
+    resolution: {integrity: sha512-QQiYxHuyZ9gQUIrmPo3IA+hUl4KYk8uSA7cHrcKd/l3p1OTpZcM0Tbp9x7FAtXdAYhlasd60ncPpgu6ihG6TOA==}
     dev: true
 
   /unicode-canonical-property-names-ecmascript@2.0.1:

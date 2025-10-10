@@ -1,2 +1,3 @@
 packages:
     - packages/photo-scoop
+    - packages/docs-site

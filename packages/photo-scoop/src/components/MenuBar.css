@@ -1,0 +1,83 @@
+/**
+ * MenuBar Styles
+ */
+
+.menu-bar {
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 1rem;
+    background: var(--color-bg);
+    border-bottom: 1px solid var(--color-border);
+    flex-shrink: 0;
+    user-select: none;
+}
+
+.menu-bar-left {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.app-title {
+    font-size: 1.125rem;
+    font-weight: 600;
+    margin: 0;
+    color: var(--color-primary);
+}
+
+.menu-bar-right {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.auth-status {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.375rem 0.75rem;
+    background: var(--color-bg-secondary);
+    border-radius: 6px;
+    border: 1px solid var(--color-border);
+}
+
+.user-avatar {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    border: 1px solid var(--color-border);
+}
+
+.user-name {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #374151;
+}
+
+.menu-btn {
+    padding: 0.375rem 0.75rem;
+    font-size: 0.875rem;
+    background: transparent;
+    border: 1px solid var(--color-border);
+    color: #374151;
+    min-width: auto;
+}
+
+.menu-btn:hover:not(:disabled) {
+    background: var(--color-bg-secondary);
+    border-color: var(--color-primary);
+}
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+    .user-name,
+    .menu-btn {
+        color: #d1d5db;
+    }
+
+    .menu-btn:hover:not(:disabled) {
+        color: #e5e7eb;
+    }
+}

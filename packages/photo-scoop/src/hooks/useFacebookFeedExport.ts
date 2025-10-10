@@ -152,6 +152,27 @@ export function useFacebookFeedExport(): UseFacebookFeedExportReturn {
                             i
                         );
 
+                        const fileName = destinationPath.split(/[/\\]/).pop() || `image_${i}`;
+
+                        // Create download item
+                        const downloadItem: import("../types/facebook").DownloadItem = {
+                            id: `${post.id}_${i}_${Date.now()}`,
+                            type: "photo",
+                            url: imageUrl,
+                            destinationPath,
+                            postId: post.id,
+                            status: "downloading",
+                            timestamp: Date.now(),
+                            fileName,
+                        };
+
+                        // Add to download items
+                        updatedState = {
+                            ...updatedState,
+                            downloadItems: [...updatedState.downloadItems, downloadItem],
+                        };
+                        setExportState(updatedState);
+
                         console.log(`Downloading to: ${destinationPath}`);
 
                         const result = await downloadImage(
@@ -164,10 +185,35 @@ export function useFacebookFeedExport(): UseFacebookFeedExportReturn {
                                 updatedState,
                                 imageUrl
                             );
+                            
+                            // Update download item to complete
+                            updatedState = {
+                                ...updatedState,
+                                downloadItems: updatedState.downloadItems.map((item) =>
+                                    item.id === downloadItem.id
+                                        ? { ...item, status: "complete" as const }
+                                        : item
+                                ),
+                            };
+
                             console.log(
                                 `Successfully saved: ${result.savedPath}`
                             );
                         } else {
+                            // Update download item to error
+                            updatedState = {
+                                ...updatedState,
+                                downloadItems: updatedState.downloadItems.map((item) =>
+                                    item.id === downloadItem.id
+                                        ? {
+                                              ...item,
+                                              status: "error" as const,
+                                              error: result.error || "Failed to download image",
+                                          }
+                                        : item
+                                ),
+                            };
+
                             updatedState = addExportError(
                                 updatedState,
                                 result.error || "Failed to download image",

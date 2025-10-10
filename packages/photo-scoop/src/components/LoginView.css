@@ -1,0 +1,196 @@
+/**
+ * LoginView Styles
+ */
+
+.login-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 2rem;
+}
+
+.login-content {
+    width: 100%;
+    max-width: 480px;
+    background: var(--color-bg);
+    border-radius: 16px;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+        0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    overflow: hidden;
+}
+
+.login-header {
+    padding: 3rem 2rem 2rem;
+    text-align: center;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.login-header h1 {
+    margin: 0 0 0.5rem 0;
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+.login-subtitle {
+    margin: 0;
+    font-size: 1.125rem;
+    opacity: 0.95;
+}
+
+.login-body {
+    padding: 2rem;
+}
+
+.login-body > p {
+    margin: 0 0 1.5rem 0;
+    color: #6b7280;
+    text-align: center;
+    line-height: 1.6;
+}
+
+.facebook-login-btn {
+    width: 100%;
+    padding: 1rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    background: #1877f2;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+}
+
+.facebook-login-btn:hover:not(:disabled) {
+    background: #166fe5;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(24, 119, 242, 0.4);
+}
+
+.facebook-login-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.facebook-icon {
+    width: 24px;
+    height: 24px;
+}
+
+.btn-spinner {
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    border-top-color: white;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+.login-error {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    border-radius: 8px;
+    font-size: 0.875rem;
+}
+
+.login-error strong {
+    display: block;
+    color: var(--color-error);
+    margin-bottom: 0.5rem;
+}
+
+.login-error p {
+    margin: 0.375rem 0;
+    color: #991b1b;
+    line-height: 1.5;
+}
+
+.error-hint {
+    font-size: 0.8125rem !important;
+    color: #6b7280 !important;
+    font-style: italic;
+}
+
+.login-footer {
+    padding: 1.5rem 2rem;
+    background: var(--color-bg-secondary);
+    border-top: 1px solid var(--color-border);
+}
+
+.setup-info {
+    font-size: 0.875rem;
+}
+
+.setup-info summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: #6b7280;
+    user-select: none;
+}
+
+.setup-info summary:hover {
+    color: var(--color-primary);
+}
+
+.setup-info ol {
+    margin: 1rem 0 0 0;
+    padding-left: 1.5rem;
+    color: #6b7280;
+    line-height: 1.7;
+}
+
+.setup-info li {
+    margin: 0.5rem 0;
+}
+
+.setup-info a {
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+.setup-info a:hover {
+    text-decoration: underline;
+}
+
+.setup-info code {
+    font-size: 0.8125rem;
+}
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+    .login-body > p {
+        color: #9ca3af;
+    }
+
+    .login-error {
+        background: #3f1f1f;
+        border-color: #7f1d1d;
+    }
+
+    .login-error p {
+        color: #fca5a5;
+    }
+
+    .error-hint {
+        color: #9ca3af !important;
+    }
+
+    .setup-info summary,
+    .setup-info ol {
+        color: #9ca3af;
+    }
+
+    .setup-info summary:hover {
+        color: #60a5fa;
+    }
+}
