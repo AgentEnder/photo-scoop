@@ -1,0 +1,39 @@
+<!-- Placeholder for Step 3 - Export Progress -->
+<svg width="600" height="400" xmlns="http://www.w3.org/2000/svg">
+    <rect width="600" height="400" fill="#f0f2f5" />
+    <rect x="50" y="30" width="500" height="340" rx="10" fill="white" stroke="#dddfe2"
+        stroke-width="2" />
+
+    <!-- Title -->
+    <text x="300" y="70" font-family="Arial, sans-serif" font-size="20" fill="#1c1e21"
+        text-anchor="middle" font-weight="bold">Export in Progress</text>
+
+    <!-- Progress circle -->
+    <circle cx="300" cy="150" r="50" fill="none" stroke="#dddfe2" stroke-width="8" />
+    <circle cx="300" cy="150" r="50" fill="none" stroke="#28a745" stroke-width="8"
+        stroke-dasharray="220 314" transform="rotate(-90 300 150)" />
+    <text x="300" y="160" font-family="Arial, sans-serif" font-size="24" fill="#28a745"
+        text-anchor="middle" font-weight="bold">70%</text>
+
+    <!-- Stats -->
+    <rect x="80" y="230" width="440" height="100" rx="5" fill="#f0f2f5" />
+    <text x="100" y="255" font-family="Arial, sans-serif" font-size="14" fill="#1c1e21"><tspan
+            font-weight="bold">Posts:</tspan> 350 / 500</text>
+    <text x="100" y="280" font-family="Arial, sans-serif" font-size="14" fill="#1c1e21"><tspan
+            font-weight="bold">Images:</tspan> 1,323 / 1,890</text>
+    <text x="100" y="305" font-family="Arial, sans-serif" font-size="14" fill="#1c1e21"><tspan
+            font-weight="bold">Remaining:</tspan> 9 minutes</text>
+
+    <!-- Buttons -->
+    <rect x="120" y="340" width="120" height="40" rx="8" fill="#ffc107" />
+    <text x="180" y="366" font-family="Arial, sans-serif" font-size="14" fill="#333"
+        text-anchor="middle" font-weight="bold">⏸ Pause</text>
+
+    <rect x="260" y="340" width="120" height="40" rx="8" fill="#dc3545" />
+    <text x="320" y="366" font-family="Arial, sans-serif" font-size="14" fill="white"
+        text-anchor="middle" font-weight="bold">✖ Cancel</text>
+
+    <rect x="400" y="340" width="120" height="40" rx="8" fill="#6c757d" />
+    <text x="460" y="366" font-family="Arial, sans-serif" font-size="14" fill="white"
+        text-anchor="middle" font-weight="bold">📂 Open</text>
+</svg>

@@ -1,0 +1,41 @@
+<!-- Placeholder for Step 2 - Settings -->
+<svg width="600" height="400" xmlns="http://www.w3.org/2000/svg">
+    <rect width="600" height="400" fill="#f0f2f5" />
+    <rect x="50" y="30" width="500" height="340" rx="10" fill="white" stroke="#dddfe2"
+        stroke-width="2" />
+
+    <!-- Title -->
+    <text x="300" y="70" font-family="Arial, sans-serif" font-size="20" fill="#1c1e21"
+        text-anchor="middle" font-weight="bold">Export Settings</text>
+
+    <!-- Directory -->
+    <text x="80" y="110" font-family="Arial, sans-serif" font-size="14" fill="#1c1e21"
+        font-weight="bold">Save Directory:</text>
+    <rect x="80" y="120" width="350" height="35" rx="5" fill="#f0f2f5" stroke="#dddfe2"
+        stroke-width="1" />
+    <text x="90" y="143" font-family="Arial, sans-serif" font-size="12" fill="#65676b">
+        C:\Users\You\Pictures\Facebook</text>
+    <rect x="445" y="120" width="80" height="35" rx="5" fill="#1877f2" />
+    <text x="485" y="143" font-family="Arial, sans-serif" font-size="12" fill="white"
+        text-anchor="middle" font-weight="bold">Browse</text>
+
+    <!-- Template -->
+    <text x="80" y="185" font-family="Arial, sans-serif" font-size="14" fill="#1c1e21"
+        font-weight="bold">Path Template:</text>
+    <rect x="80" y="195" width="440" height="35" rx="5" fill="#f0f2f5" stroke="#dddfe2"
+        stroke-width="1" />
+    <text x="90" y="218" font-family="Monaco, monospace" font-size="11" fill="#dc3545">
+        {year}/{month}/{author}_{date}_{index}</text>
+
+    <!-- Available tokens -->
+    <rect x="80" y="250" width="440" height="90" rx="5" fill="#e7f3ff" stroke="#1877f2"
+        stroke-width="1" />
+    <text x="90" y="270" font-family="Arial, sans-serif" font-size="12" fill="#1877f2"
+        font-weight="bold">Available Tokens:</text>
+    <text x="90" y="290" font-family="Monaco, monospace" font-size="10" fill="#65676b">{author}
+        {year} {month} {day} {time}</text>
+    <text x="90" y="310" font-family="Monaco, monospace" font-size="10" fill="#65676b">{post_id}
+        {album} {index} {date_posted}</text>
+    <text x="90" y="330" font-family="Arial, sans-serif" font-size="10" fill="#65676b"
+        font-style="italic">Click any token to insert into template</text>
+</svg>

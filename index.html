@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta
+            name="description"
+            content="PhotoScoop - Download and organize your Facebook photos locally with complete privacy"
+        />
+        <title>PhotoScoop - Private & Local</title>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <header>
+            <div class="container">
+                <div class="logo">
+                    <img
+                        src="images/logo.svg"
+                        alt="PhotoScoop"
+                        class="logo-img"
+                    />
+                    <h1>PhotoScoop</h1>
+                </div>
+                <nav>
+                    <a href="#features">Features</a>
+                    <a href="#how-it-works">How It Works</a>
+                    <a href="#privacy">Privacy</a>
+                    <a href="#data-deletion">Data Deletion</a>
+                </nav>
+            </div>
+        </header>
+
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h2>Take Control of Your Facebook Photos</h2>
+                    <p class="hero-subtitle">
+                        Download and organize all your Facebook photos locally
+                        with complete privacy and control
+                    </p>
+                    <div class="hero-cta">
+                        <a
+                            href="https://github.com/yourusername/photo-scoop/releases"
+                            class="btn btn-primary"
+                            >Download for Windows</a
+                        >
+                        <a href="#how-it-works" class="btn btn-secondary"
+                            >Learn More</a
+                        >
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="images/app-screenshot.svg" alt="App Screenshot" />
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features">
+            <div class="container">
+                <h2>Features</h2>
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">📥</div>
+                        <h3>Complete Export</h3>
+                        <p>
+                            Download all photos from your Facebook feed,
+                            including posts by you, posts on your timeline, and
+                            posts you're tagged in.
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🗂️</div>
+                        <h3>Smart Organization</h3>
+                        <p>
+                            Automatically organize photos using customizable
+                            path templates with author names, dates, albums, and
+                            more.
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">⏯️</div>
+                        <h3>Pause & Resume</h3>
+                        <p>
+                            Rate-limited with pause/resume functionality. Stop
+                            and continue your export anytime without losing
+                            progress.
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🔒</div>
+                        <h3>100% Private</h3>
+                        <p>
+                            Desktop application that runs entirely on your
+                            machine. No servers, no cloud storage, complete
+                            privacy.
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎨</div>
+                        <h3>Flexible Templates</h3>
+                        <p>
+                            Customize file naming with tokens like {author},
+                            {date}, {year}, {album}, and more.
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📊</div>
+                        <h3>Progress Tracking</h3>
+                        <p>
+                            Real-time progress display showing posts processed,
+                            images downloaded, and estimated time remaining.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="how-it-works" class="how-it-works">
+            <div class="container">
+                <h2>How It Works</h2>
+                <div class="steps">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h3>Connect Your Facebook Account</h3>
+                            <p>
+                                Authenticate securely through Facebook's
+                                official OAuth system. We only request the
+                                permissions needed to read your posts.
+                            </p>
+                            <img
+                                src="images/step-1-login.svg"
+                                alt="Login Screen"
+                                class="step-image"
+                            />
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h3>Choose Your Settings</h3>
+                            <p>
+                                Select where to save your photos and customize
+                                the folder structure using our flexible path
+                                template system.
+                            </p>
+                            <img
+                                src="images/step-2-settings.svg"
+                                alt="Settings Screen"
+                                class="step-image"
+                            />
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h3>Start the Export</h3>
+                            <p>
+                                Click start and watch as your photos are
+                                downloaded and organized. Pause anytime and
+                                resume later.
+                            </p>
+                            <img
+                                src="images/step-3-export.svg"
+                                alt="Export Progress Screen"
+                                class="step-image"
+                            />
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <h3>Access Your Photos Locally</h3>
+                            <p>
+                                All your photos are saved directly to your
+                                computer, organized exactly how you want them.
+                            </p>
+                            <img
+                                src="images/step-4-results.svg"
+                                alt="Results Folder"
+                                class="step-image"
+                            />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="privacy" class="privacy-section">
+            <div class="container">
+                <h2>🔐 Your Data, Your Control</h2>
+                <div class="privacy-content">
+                    <div class="privacy-card highlight">
+                        <h3>How We Handle Your Data</h3>
+                        <p class="emphasis">We don't. And that's the point.</p>
+                        <p>
+                            PhotoScoop is a desktop application that runs
+                            entirely on your local machine. Here's what that
+                            means for your privacy:
+                        </p>
+                        <ul class="privacy-list">
+                            <li>
+                                <strong>No Cloud Storage:</strong> Your photos
+                                are downloaded directly from Facebook to your
+                                computer. They never pass through our servers
+                                because we don't have any servers.
+                            </li>
+                            <li>
+                                <strong>No Data Collection:</strong> We don't
+                                collect, store, or have access to your photos,
+                                Facebook data, or personal information.
+                            </li>
+                            <li>
+                                <strong>No Tracking:</strong> No analytics, no
+                                telemetry, no tracking of any kind. What you do
+                                with this app stays on your machine.
+                            </li>
+                            <li>
+                                <strong>Local Authentication:</strong> Your
+                                Facebook access token is stored locally using
+                                secure operating system storage. We never see
+                                it.
+                            </li>
+                            <li>
+                                <strong>Open Source:</strong> The entire
+                                application code is open source and auditable.
+                                You can verify exactly what the app does.
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="privacy-card">
+                        <h3>What Permissions Do We Need?</h3>
+                        <p>
+                            When you connect your Facebook account, we request
+                            these permissions:
+                        </p>
+                        <ul class="privacy-list">
+                            <li>
+                                <strong>public_profile:</strong> Basic profile
+                                information (name, profile picture)
+                            </li>
+                            <li>
+                                <strong>email:</strong> Your email address (used
+                                for display purposes only)
+                            </li>
+                            <li>
+                                <strong>user_posts:</strong> Access to read your
+                                posts and photos
+                            </li>
+                        </ul>
+                        <p>
+                            These permissions allow the app to fetch your photos
+                            from Facebook. The app runs locally on your machine
+                            and only communicates directly with Facebook's API.
+                        </p>
+                    </div>
+
+                    <div class="privacy-card">
+                        <h3>What Data Stays on Your Computer?</h3>
+                        <p>The only data stored is:</p>
+                        <ul class="privacy-list">
+                            <li>
+                                Your Facebook access token (stored securely in
+                                your OS keychain/credential manager)
+                            </li>
+                            <li>
+                                Export progress state (so you can resume
+                                interrupted exports)
+                            </li>
+                            <li>
+                                Your app settings (save directory, path template
+                                preferences)
+                            </li>
+                            <li>
+                                The photos you download (saved to your chosen
+                                location)
+                            </li>
+                        </ul>
+                        <p>
+                            All of this data lives only on your machine and can
+                            be deleted at any time.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="data-deletion" class="data-deletion-section">
+            <div class="container">
+                <h2>🗑️ Data Deletion Request</h2>
+                <div class="deletion-content">
+                    <div class="deletion-card highlight">
+                        <h3>How to Delete Your Data</h3>
+                        <p class="emphasis">
+                            Since this is a desktop application, all your data
+                            is already on your computer—not ours.
+                        </p>
+                        <p>
+                            Because PhotoScoop is a local desktop application,
+                            we never receive, store, or have access to your
+                            data. Everything stays on your machine.
+                        </p>
+
+                        <h4>To completely remove all app data:</h4>
+                        <ol class="deletion-steps">
+                            <li>
+                                <strong
+                                    >Revoke App Permissions on Facebook:</strong
+                                >
+                                <ul>
+                                    <li>
+                                        Go to Facebook Settings → Apps and
+                                        Websites
+                                    </li>
+                                    <li>Find "PhotoScoop"</li>
+                                    <li>
+                                        Click "Remove" to revoke all permissions
+                                    </li>
+                                    <li>
+                                        This immediately invalidates any access
+                                        tokens
+                                    </li>
+                                </ul>
+                            </li>
+                            <li>
+                                <strong>Delete Downloaded Photos:</strong>
+                                <ul>
+                                    <li>
+                                        Navigate to the folder where you chose
+                                        to save your photos
+                                    </li>
+                                    <li>
+                                        Delete the folder and all its contents
+                                    </li>
+                                </ul>
+                            </li>
+                            <li>
+                                <strong>Remove App Data:</strong>
+                                <ul>
+                                    <li>
+                                        <strong>Windows:</strong> Uninstall the
+                                        app through "Add or Remove Programs" and
+                                        delete
+                                        <code
+                                            >%APPDATA%\com.photo-scoop.app</code
+                                        >
+                                    </li>
+                                    <li>
+                                        <strong>macOS:</strong> Move the app to
+                                        Trash and delete
+                                        <code
+                                            >~/Library/Application
+                                            Support/com.photo-scoop.app</code
+                                        >
+                                    </li>
+                                    <li>
+                                        <strong>Linux:</strong> Remove the app
+                                        and delete
+                                        <code>~/.config/photo-scoop</code>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ol>
+
+                        <p class="note">
+                            <strong>Note:</strong> Since we don't have servers
+                            or databases, there's nothing for us to delete on
+                            our end. All app data exists only on your device.
+                        </p>
+                    </div>
+
+                    <div class="deletion-card">
+                        <h3>What Happens When You Revoke Access?</h3>
+                        <p>
+                            When you revoke the app's permissions on Facebook:
+                        </p>
+                        <ul class="privacy-list">
+                            <li>
+                                The app can no longer access your Facebook data
+                            </li>
+                            <li>
+                                Any stored access tokens become invalid
+                                immediately
+                            </li>
+                            <li>
+                                The app will require re-authentication if you
+                                want to use it again
+                            </li>
+                            <li>
+                                Your previously downloaded photos remain on your
+                                computer until you delete them
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="deletion-card">
+                        <h3>Need Help?</h3>
+                        <p>
+                            If you have questions about data deletion or
+                            privacy:
+                        </p>
+                        <ul class="privacy-list">
+                            <li>
+                                📧 Email:
+                                <a href="mailto:privacy@craigory.dev"
+                                    >privacy@craigory.dev</a
+                                >
+                            </li>
+                            <li>
+                                🐛 GitHub Issues:
+                                <a
+                                    href="https://github.com/yourusername/photo-scoop/issues"
+                                    >Report an Issue</a
+                                >
+                            </li>
+                            <li>
+                                📖 Documentation:
+                                <a
+                                    href="https://github.com/yourusername/photo-scoop/wiki"
+                                    >Read the Docs</a
+                                >
+                            </li>
+                        </ul>
+                        <p class="note">
+                            Remember: We cannot delete data we never had access
+                            to. This is a feature, not a limitation!
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="tech-stack">
+            <div class="container">
+                <h2>Built With Modern Technology</h2>
+                <div class="tech-grid">
+                    <div class="tech-item">
+                        <img
+                            src="images/tech-tauri.svg"
+                            alt="Tauri"
+                            class="tech-logo"
+                        />
+                        <p>Tauri</p>
+                    </div>
+                    <div class="tech-item">
+                        <img
+                            src="images/tech-react.svg"
+                            alt="React"
+                            class="tech-logo"
+                        />
+                        <p>React</p>
+                    </div>
+                    <div class="tech-item">
+                        <img
+                            src="images/tech-typescript.svg"
+                            alt="TypeScript"
+                            class="tech-logo"
+                        />
+                        <p>TypeScript</p>
+                    </div>
+                    <div class="tech-item">
+                        <img
+                            src="images/tech-rust.svg"
+                            alt="Rust"
+                            class="tech-logo"
+                        />
+                        <p>Rust</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <h4>PhotoScoop</h4>
+                        <p>
+                            A privacy-focused desktop app for exporting your
+                            Facebook photos.
+                        </p>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Links</h4>
+                        <ul>
+                            <li>
+                                <a
+                                    href="https://github.com/yourusername/photo-scoop"
+                                    >GitHub Repository</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="https://github.com/yourusername/photo-scoop/releases"
+                                    >Download</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="https://github.com/yourusername/photo-scoop/issues"
+                                    >Report Issues</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="https://github.com/yourusername/photo-scoop/wiki"
+                                    >Documentation</a
+                                >
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Privacy</h4>
+                        <ul>
+                            <li><a href="#privacy">Privacy Policy</a></li>
+                            <li><a href="#data-deletion">Data Deletion</a></li>
+                            <li>
+                                <a href="mailto:privacy@example.com"
+                                    >Contact Us</a
+                                >
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>
+                        &copy; 2025 PhotoScoop. Open Source under MIT License.
+                    </p>
+                    <p class="disclaimer">
+                        This application is not affiliated with, endorsed by, or
+                        connected to Facebook/Meta Platforms, Inc.
+                    </p>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

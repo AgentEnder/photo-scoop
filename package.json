@@ -1,0 +1,7 @@
+{
+    "name": "docs-site",
+    "private": true,
+    "devDependencies": {
+        "@types/node": "^24.7.1"
+    }
+}

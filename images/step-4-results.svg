@@ -1,0 +1,39 @@
+<!-- Placeholder for Step 4 - Results -->
+<svg width="600" height="400" xmlns="http://www.w3.org/2000/svg">
+    <rect width="600" height="400" fill="#ffffff" />
+    <rect x="30" y="20" width="540" height="360" rx="5" fill="#f0f2f5" stroke="#dddfe2"
+        stroke-width="1" />
+
+    <!-- Folder window header -->
+    <rect x="30" y="20" width="540" height="40" rx="5" fill="#1877f2" />
+    <text x="50" y="45" font-family="Arial, sans-serif" font-size="14" fill="white"
+        font-weight="bold">📁 Facebook Photos Export</text>
+
+    <!-- Address bar -->
+    <rect x="50" y="70" width="500" height="30" rx="3" fill="white" stroke="#dddfe2"
+        stroke-width="1" />
+    <text x="60" y="90" font-family="Arial, sans-serif" font-size="12" fill="#65676b">
+        C:\Users\You\Pictures\Facebook</text>
+
+    <!-- Folder tree -->
+    <rect x="50" y="120" width="500" height="240" fill="white" stroke="#dddfe2" stroke-width="1" />
+
+    <!-- Folders -->
+    <text x="70" y="145" font-family="Arial, sans-serif" font-size="13" fill="#1c1e21">📁 2023</text>
+    <text x="90" y="170" font-family="Arial, sans-serif" font-size="12" fill="#65676b">📁 11</text>
+    <text x="110" y="190" font-family="Arial, sans-serif" font-size="11" fill="#65676b">🖼
+        John_Doe_2023-11-15_0.jpg</text>
+    <text x="110" y="210" font-family="Arial, sans-serif" font-size="11" fill="#65676b">🖼
+        Jane_Smith_2023-11-20_0.jpg</text>
+    <text x="90" y="235" font-family="Arial, sans-serif" font-size="12" fill="#65676b">📁 12</text>
+
+    <text x="70" y="260" font-family="Arial, sans-serif" font-size="13" fill="#1c1e21">📁 2024</text>
+    <text x="90" y="280" font-family="Arial, sans-serif" font-size="12" fill="#65676b">📁 01</text>
+    <text x="90" y="300" font-family="Arial, sans-serif" font-size="12" fill="#65676b">📁 02</text>
+    <text x="90" y="320" font-family="Arial, sans-serif" font-size="12" fill="#65676b">📁 03</text>
+
+    <!-- Status bar -->
+    <rect x="50" y="360" width="500" height="30" fill="#e7f3ff" />
+    <text x="60" y="380" font-family="Arial, sans-serif" font-size="11" fill="#1877f2">✓ 1,890
+        images successfully exported and organized</text>
+</svg>
