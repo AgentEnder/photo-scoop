@@ -18,7 +18,7 @@ function ensureDir(path) {
 
 const source = readdirSync(__dirname, { withFileTypes: true, recursive: true });
 for (const file of source) {
-    if (file.isFile()) {
+    if (file.isFile() && !file.parentPath.includes("node_modules")) {
         const relativePath = join(
             relative(workspaceRoot, file.parentPath),
             file.name
