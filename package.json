@@ -1,30 +1,30 @@
 {
-    "name": "@photo-scoop/source",
-    "private": true,
-    "version": "0.1.0",
-    "type": "module",
-    "scripts": {
-        "start": "nx dev tauri-backend"
-    },
-    "dependencies": {
-        "@nx/workspace": "^21.6.4",
-        "nx-github-pages": "^1.2.0"
-    },
-    "devDependencies": {
-        "@nx/devkit": "^21.6.4",
-        "@nx/vite": "21.6.4",
-        "@nx/web": "21.6.4",
-        "@tauri-apps/cli": "^2",
-        "@types/react": "^18.3.1",
-        "@types/react-dom": "^18.3.1",
-        "@vitejs/plugin-react": "^4.3.4",
-        "@vitest/ui": "^3.0.0",
-        "http-server": "^14.1.1",
-        "jiti": "2.4.2",
-        "nx": "21.6.4",
-        "typescript": "~5.6.2",
-        "vite": "^6.0.3",
-        "vitest": "^3.0.0"
-    },
-    "packageManager": "pnpm@8.15.1+sha1.8adba2d20330c02d3856e18c4eb3819d1d3ca6aa"
+  "name": "@photo-scoop/source",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "start": "nx dev tauri-backend"
+  },
+  "dependencies": {
+    "@nx/workspace": "22.6.3",
+    "nx-github-pages": "^1.2.0"
+  },
+  "devDependencies": {
+    "@nx/devkit": "22.6.3",
+    "@nx/vite": "22.6.3",
+    "@nx/web": "22.6.3",
+    "@tauri-apps/cli": "^2",
+    "@types/react": "^18.3.1",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "@vitest/ui": "4.1.2",
+    "http-server": "^14.1.1",
+    "jiti": "2.4.2",
+    "nx": "22.6.3",
+    "typescript": "~5.6.2",
+    "vite": "^6.0.3",
+    "vitest": "4.1.2"
+  },
+  "packageManager": "pnpm@8.15.1+sha1.8adba2d20330c02d3856e18c4eb3819d1d3ca6aa"
 }

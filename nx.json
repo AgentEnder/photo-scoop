@@ -1,10 +1,14 @@
 {
-    "$schema": "./node_modules/nx/schemas/nx-schema.json",
-    "targetDefaults": {
-        "build": {
-            "outputs": ["{projectRoot}/dist"],
-            "cache": true
-        }
-    },
-    "plugins": ["@nx/vite/plugin"]
+  "$schema": "./node_modules/nx/schemas/nx-schema.json",
+  "targetDefaults": {
+    "build": {
+      "outputs": [
+        "{projectRoot}/dist"
+      ],
+      "cache": true
+    }
+  },
+  "plugins": [
+    "@nx/vite/plugin"
+  ]
 }
