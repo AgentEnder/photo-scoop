@@ -31,3 +31,5 @@ dist-ssr
 .github/instructions/nx.instructions.md
 vite.config.*.timestamp*
 vitest.config.*.timestamp*
+.claude/worktrees
+.claude/settings.local.json
